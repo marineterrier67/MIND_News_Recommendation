@@ -8,7 +8,6 @@ A news recommender that also says **why** it recommends each article:
 > *Recommended because you read "Meghan Markle Personally Calls British Politician to Thank Her…"; both talk about meghan, harry, prince.*
 
 - **Notebook on Kaggle:** https://www.kaggle.com/code/marineterrier/mind-news-recommendation
-- **Report:** [`report/Group4_MIND_News_Recommendation_report.pdf`](report/Group4_MIND_News_Recommendation_report.pdf)
 - **Datasets (Kaggle):**
   [MIND: Microsoft News Recommendation Dataset](https://www.kaggle.com/datasets/arashnic/mind-news-dataset) ·
   [Microsoft News Recommendation Dataset Train](https://www.kaggle.com/datasets/bninopaul/microsoft-news-recommendation-dataset-train)

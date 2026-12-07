@@ -18,7 +18,7 @@ A news recommender that also says **why** it recommends each article:
 1. **Data** — MIND-small (Microsoft News): articles + user click logs.
 2. **Recommender** — NAML news encoder (title, abstract, category, subcategory) + NRMS self-attention, with Word2Vec word vectors.
 3. **Explanation** — for each recommended article: the history article that matters most (leave-one-out), the shared TF-IDF keywords, and a short sentence.
-4. **Evaluation** — AUC, MRR, nDCG for the ranking; fidelity and coverage for the explanations.
+4. **Evaluation** — AUC, MRR, nDCG for the ranking; fidelity, coverage and a human evaluation for the explanations.
 
 ## Results (MIND-small, evaluation split)
 
@@ -32,6 +32,8 @@ A news recommender that also says **why** it recommends each article:
 | Proposed (Fastformer) | 0.659 | 0.295 | 0.319 | 0.381 |
 
 Explanation fidelity (average score drop when the reason article is removed): **leave-one-out 0.251**, TF-IDF 0.173, random 0.034, attention 0.024.
+
+Human evaluation (30 explanations, 4 annotators, scale 1–5): clarity **4.01**, relevance 3.51, trust 3.23.
 
 ## Run it
 

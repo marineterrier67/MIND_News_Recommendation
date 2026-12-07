@@ -1,7 +1,8 @@
 # Explainable News Recommendation on MIND
 
 Web Mining project — Hanoi University of Science and Technology (HUST)
-Group 4: Iban HENNES · Awen KOCHER · Mathis MICAUD · Marine TERRIER — Supervisor: Quang Huy Duong
+Group 4: Iban HENNES · Awen KOCHER · Mathis MICAUD · Marine TERRIER 
+Supervisor: Quang Huy Duong
 
 A news recommender that also says **why** it recommends each article:
 

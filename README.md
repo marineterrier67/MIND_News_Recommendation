@@ -1,16 +1,14 @@
 # Explainable News Recommendation on MIND
 
 Web Mining project — Hanoi University of Science and Technology (HUST)
-
-Group 4: Iban HENNES · Awen KOCHER · Mathis MICAUD · Marine TERRIER 
-
-Supervisor: Quang Huy Duong
+Group 4: Iban HENNES · Awen KOCHER · Mathis MICAUD · Marine TERRIER — Supervisor: Quang Huy Duong
 
 A news recommender that also says **why** it recommends each article:
 
 > *Recommended because you read "Meghan Markle Personally Calls British Politician to Thank Her…"; both talk about meghan, harry, prince.*
 
 - **Notebook on Kaggle:** https://www.kaggle.com/code/marineterrier/mind-news-recommendation
+- **Report:** [`Group4_MIND_News_Recommendation_report.pdf`](Group4_MIND_News_Recommendation_report.pdf)
 - **Datasets (Kaggle):**
   [MIND: Microsoft News Recommendation Dataset](https://www.kaggle.com/datasets/arashnic/mind-news-dataset) ·
   [Microsoft News Recommendation Dataset Train](https://www.kaggle.com/datasets/bninopaul/microsoft-news-recommendation-dataset-train)
@@ -38,7 +36,7 @@ Explanation fidelity (average score drop when the reason article is removed): **
 ## Run it
 
 **On Kaggle (recommended, free GPU)**
-1. *File > Import Notebook* → `web-mining-mind-news-recommendation.ipynb`
+1. *File > Import Notebook* → `mind_news_recommendation.ipynb`
 2. *Add Input* → the two datasets: [arashnic/mind-news-dataset](https://www.kaggle.com/datasets/arashnic/mind-news-dataset) and [bninopaul/microsoft-news-recommendation-dataset-train](https://www.kaggle.com/datasets/bninopaul/microsoft-news-recommendation-dataset-train)
 3. Accelerator **GPU**, Internet **On**
 4. *Save Version > Save & Run All* (about 1 hour)
@@ -46,14 +44,14 @@ Explanation fidelity (average score drop when the reason article is removed): **
 **On your computer**
 ```bash
 pip install -r requirements.txt
-jupyter notebook web-mining-mind-news-recommendation.ipynb
+jupyter notebook mind_news_recommendation.ipynb
 ```
 
 ## Files
 
 | File | Content |
 |---|---|
-| `web-mining-mind-news-recommendation.ipynb` | All the code, with outputs |
+| `mind_news_recommendation.ipynb` | All the code, with outputs |
 | `requirements.txt` | Python libraries |
-| `report/` | Final report (PDF) |
-| `slides/` | Presentation |
+| `Group4_MIND_News_Recommendation_report.pdf` | Final report |
+| `human_eval/` | Ratings of 30 explanations by the 4 group members (relevance, clarity, trust) |
